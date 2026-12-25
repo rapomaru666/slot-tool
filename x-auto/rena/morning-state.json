@@ -1,16 +1,5 @@
 {
   "days": {
-    "2026-10-23": {
-      "status": "published",
-      "planned_time_jst": "10:07",
-      "text": "おはよ〜🙌\n今日もよろしく☺️",
-      "text_source": "normal",
-      "context_category": null,
-      "context_source_url": null,
-      "buffer_post_id": "6adaf40d535235087b83fd77",
-      "sent_at": "2026-10-23T05:43:42.139Z",
-      "external_link": "https://twitter.com/renatotaikun/status/2113506628540440777"
-    },
     "2026-10-24": {
       "status": "skipped",
       "reason": "occasional_rest_day",
@@ -605,6 +594,17 @@
       "buffer_post_id": "6b2cc1a6b187c1e57ca3ae81",
       "sent_at": "2026-12-24T06:54:31.083Z",
       "external_link": "https://twitter.com/renatotaikun/status/2135992497746694552"
+    },
+    "2026-12-25": {
+      "status": "published",
+      "planned_time_jst": "10:03",
+      "text": "おはよう☺️\n今日もがんばってこ〜",
+      "text_source": "normal",
+      "context_category": null,
+      "context_source_url": null,
+      "buffer_post_id": "6b2e18961190b2fe847d6066",
+      "sent_at": "2026-12-25T07:17:42.521Z",
+      "external_link": "https://twitter.com/renatotaikun/status/2136360721696923791"
     }
   }
 }
