@@ -1,10 +1,5 @@
 {
   "days": {
-    "2026-10-27": {
-      "status": "skipped",
-      "reason": "occasional_rest_day",
-      "planned_time_jst": "10:08"
-    },
     "2026-10-28": {
       "status": "published",
       "planned_time_jst": "10:01",
@@ -611,6 +606,11 @@
       "buffer_post_id": "6b3212e31ba997d516309e41",
       "sent_at": "2026-12-28T07:42:27.661Z",
       "external_link": "https://twitter.com/renatotaikun/status/2137454114590036441"
+    },
+    "2026-12-29": {
+      "status": "skipped",
+      "reason": "occasional_rest_day",
+      "planned_time_jst": "09:59"
     }
   }
 }
